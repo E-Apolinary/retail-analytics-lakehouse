@@ -70,3 +70,10 @@ Thumbs.db
 # Temporary files
 *.log
 *.tmp
+
+#large files
+data/raw/*
+data/processed/*
+.venv/
+--pycache__/
+.env    

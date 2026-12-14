@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 target/
 dbt_packages/
 logs/
@@ -8,10 +9,14 @@ logs/
 venv/
 env/
 # Virtual environments
+=======
+# Python virtual environments
+>>>>>>> f536aae668f570808d8b82927558eda3fdfe2be0
 .venv/
 venv/
 env/
 
+<<<<<<< HEAD
 # IDE & Editor configurations
 .vscode/
 .idea/
@@ -27,11 +32,85 @@ env/
 __pycache__/
 *.py[cod]
 *$py.class
+=======
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+>>>>>>> f536aae668f570808d8b82927558eda3fdfe2be0
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 
+<<<<<<< HEAD
 # OS generated files
 .DS_Store
 Thumbs.db
 
+=======
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.databrickscfg
+profiles.yml
+
+# VS Code and IDE
+.vscode/
+.idea/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Databricks
+.databricks/
+.spark-warehouse/
+spark-warehouse/
+metastore_db/
+
+# dbt
+target/
+dbt_packages/
+dbt_modules/
+logs/
+.user.yml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+
+# Local datasets
+data/
+*.parquet
+*.delta
+
+# Build and distribution
+build/
+dist/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+#large files
+data/raw/*
+data/processed/*
+.venv/
+--pycache__/
+.env    
+>>>>>>> f536aae668f570808d8b82927558eda3fdfe2be0

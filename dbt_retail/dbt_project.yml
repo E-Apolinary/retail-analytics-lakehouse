@@ -16,10 +16,6 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   dbt_retail:
-    bronze:
-      +materialized: view
-    silver:
-      +materialized: view
-    gold:
+    marts:
       +materialized: table
 

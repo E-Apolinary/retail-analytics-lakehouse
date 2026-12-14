@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: fact_sales
+    columns:
+      - name: invoice
+        data_tests:
+          - not_null
+
+      - name: stock_code
+        data_tests:
+          - not_null
+
+      - name: revenue
+        data_tests:
+          - not_null
+
+  - name: dim_products
+    columns:
+      - name: stock_code
+        data_tests:
+          - unique
+          - not_null
+
+  - name: daily_sales
+    columns:
+      - name: sales_date
+        data_tests:
+          - not_null
